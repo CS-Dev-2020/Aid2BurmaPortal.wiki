@@ -1,3 +1,9 @@
 Welcome to the Aid2BurmaPortal wiki!
 
-How can you reset your password if you've forgotten it?
+[How can you reset your password if you've forgotten it?](https://github.com/CS-Dev-2020/Aid2BurmaPortal/wiki/How-to-reset-password%3F) 
+
+[How to add new user for your team?](https://github.com/CS-Dev-2020/Aid2BurmaPortal/wiki/How-to-add-new-user-for-your-team)
+
+[How to submit new order?](https://github.com/CS-Dev-2020/Aid2BurmaPortal/wiki/How-to-submit-new-order)
+
+[Orders Page](https://github.com/CS-Dev-2020/Aid2BurmaPortal/wiki/Orders)
