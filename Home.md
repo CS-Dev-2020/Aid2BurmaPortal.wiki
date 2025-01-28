@@ -7,3 +7,5 @@ Welcome to the Aid2BurmaPortal wiki!
 [How to submit new order?](https://github.com/CS-Dev-2020/Aid2BurmaPortal/wiki/How-to-submit-new-order)
 
 [Orders Page](https://github.com/CS-Dev-2020/Aid2BurmaPortal/wiki/Orders)
+
+[How to link your facebook account to login to our portal](https://github.com/CS-Dev-2020/Aid2BurmaPortal/wiki/How-to-link-your-facebook-account-to-login-to-our-portal)
