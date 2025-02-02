@@ -9,3 +9,7 @@ Welcome to the Aid2BurmaPortal wiki!
 [Orders Page](https://github.com/CS-Dev-2020/Aid2BurmaPortal/wiki/Orders)
 
 [How to link your facebook account to login to our portal](https://github.com/CS-Dev-2020/Aid2BurmaPortal/wiki/How-to-link-your-facebook-account-to-login-to-our-portal)
+
+[How to view PIN to use in Messenger or Chatbots](https://github.com/CS-Dev-2020/Aid2BurmaPortal/wiki/How-to-find-PIN)
+
+[How to submit order from Facebook Messenger](https://github.com/CS-Dev-2020/Aid2BurmaPortal/wiki/How-to-submit-order-from-facebook-messenger)
