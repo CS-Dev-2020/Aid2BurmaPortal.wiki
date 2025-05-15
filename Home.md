@@ -13,3 +13,7 @@ Welcome to the Aid2BurmaPortal wiki!
 [How to view PIN to use in Messenger or Chatbots](https://github.com/CS-Dev-2020/Aid2BurmaPortal/wiki/How-to-find-PIN)
 
 [How to submit order from Facebook Messenger](https://github.com/CS-Dev-2020/Aid2BurmaPortal/wiki/How-to-submit-order-from-facebook-messenger)
+
+[How to generate e-voucher Code](https://youtu.be/r4Ro_81Orv0)
+
+[How to submit e-birthday card](https://youtu.be/zhqeMB_q37A)
