@@ -17,3 +17,7 @@ Welcome to the Aid2BurmaPortal wiki!
 [How to generate e-voucher Code](https://youtu.be/r4Ro_81Orv0)
 
 [How to submit e-birthday card](https://youtu.be/zhqeMB_q37A)
+
+[How to submit video birthday by FR within Portal] (https://youtu.be/mywNYsfFYTY)
+
+[How to submit video birthday wishes by public] (https://youtu.be/wAsajPCzgU4)
