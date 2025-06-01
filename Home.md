@@ -20,4 +20,4 @@ Welcome to the Aid2BurmaPortal wiki!
 
 [How to submit video birthday by FR within Portal](https://youtu.be/mywNYsfFYTY)
 
-[How to submit video birthday wishes by public](https://youtu.be/wAsajPCzgU4)
+[How to submit video birthday wishes by public](https://youtu.be/DeVdYHQXZn8)
